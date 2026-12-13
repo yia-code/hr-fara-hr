@@ -18,8 +18,9 @@ Firma (Nistru Demo SRL) și toți oamenii sunt fictivi.
 
 **https://hr-fara-hr.onrender.com**: fără instalare, fără parolă. Rolul se alege din lista „Sunt” din colțul de sus.
 
-Este un server gratuit: după 15 minute fără vizitatori adoarme, iar prima deschidere durează apoi până la un minut.
-La fiecare pornire datele revin la starea demo inițială (14.12.2026), deci nu stricați nimic dacă apăsați orice.
+Site-ul rulează pe un plan gratuit și este ținut treaz de [`.github/workflows/treaz.yml`](.github/workflows/treaz.yml), care îl deschide la fiecare 10 minute.
+În fiecare noapte (03:00 UTC) și la fiecare repornire datele revin la starea demo inițială (14.12.2026), deci nu stricați nimic dacă apăsați orice.
+Datele sunt comune pentru toți vizitatorii; rolul ales este al fiecăruia.
 Demo-ul online folosește analizorul local, fără Claude.
 
 ## Video și capturi de ecran

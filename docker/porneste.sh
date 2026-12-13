@@ -24,4 +24,12 @@ php artisan migrate:fresh --seed --force
 php artisan optimize
 chown -R www-data:www-data storage bootstrap/cache database
 
+# Сайт больше не засыпает (см. .github/workflows/treaz.yml), поэтому демо-данные сбрасываются каждую ночь в 03:00 UTC.
+(
+    while true; do
+        sleep $(( $(date -u -d 'tomorrow 03:00' +%s) - $(date -u +%s) ))
+        su -s /bin/sh www-data -c 'php artisan migrate:fresh --seed --force' || true
+    done
+) &
+
 exec apache2-foreground
