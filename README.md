@@ -14,6 +14,14 @@ Asta e răspunsul direct la întrebarea „ce face aplicația singură și ce r�
 
 Firma (Nistru Demo SRL) și toți oamenii sunt fictivi.
 
+## Demo online
+
+**https://hr-fara-hr.onrender.com**: fără instalare, fără parolă. Rolul se alege din lista „Sunt” din colțul de sus.
+
+Este un server gratuit: după 15 minute fără vizitatori adoarme, iar prima deschidere durează apoi până la un minut.
+La fiecare pornire datele revin la starea demo inițială (14.12.2026), deci nu stricați nimic dacă apăsați orice.
+Demo-ul online folosește analizorul local, fără Claude.
+
 ## Video și capturi de ecran
 
 - Video demo, 1:40, cu titluri: [`docs/video/demo.mp4`](docs/video/demo.mp4). Scenariul și textul pentru voce: [`docs/video/scenariu.md`](docs/video/scenariu.md).
@@ -91,6 +99,11 @@ Data demo este **luni, 14 decembrie 2026**. Butonul **„Ziua următoare →”*
 Pentru a reveni la datele demo inițiale: `php artisan migrate:fresh --seed`.
 
 Opțional: pentru ca textul liber să-l citească Claude în loc de analizorul local, puneți cheia în `.env`: `ANTHROPIC_API_KEY=...`.
+
+### Găzduire
+
+Proiectul are `Dockerfile` și `render.yaml`. Pe [Render](https://render.com): **New → Blueprint**, alegeți acest repository, **Deploy**.
+Orice alt hosting cu Docker merge la fel: containerul ascultă pe `PORT` (implicit 10000) și pornește cu date demo curate.
 
 ### Probleme frecvente
 

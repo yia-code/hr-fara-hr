@@ -9,3 +9,11 @@ services:
     branch: main
     healthCheckPath: /up
     autoDeploy: true
+    # Правки документации и видео сайт не пересобирают.
+    buildFilter:
+      ignoredPaths:
+        - README.md
+        - PLAN.txt
+        - docs/**
+        - scripts/**
+        - tests/**
