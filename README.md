@@ -211,3 +211,9 @@ Lucrurile de mai jos sunt pașii următori, nu sunt ascunse:
 - **depunerea automată a IRM19 la CNAS**: aplicația pregătește datele, contabilul le depune;
 - **calculul salariului** și al indemnizațiilor exacte: aplicația dă termenul și o estimare, contabilul calculează;
 - concedierea la inițiativa angajatorului, concediile de maternitate și de studii, cumulul de funcții, munca în ture.
+
+## Drepturi de autor
+
+© 2026 Greceanii Igor. Toate drepturile rezervate.
+
+Codul este publicat doar pentru a fi văzut și evaluat. Fără acordul scris al autorului nu poate fi copiat, modificat, distribuit sau folosit, nici integral, nici parțial.
